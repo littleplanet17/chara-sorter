@@ -7,7 +7,8 @@ characters from a set of filters.
  * Shareable links of sorter results.
 
 **Changelog**
- * 2026/12/01 - Minor change.
+ * 2026/12/01 - Florilegium verse overhaul.
+ * 2026/10/05 - Added light/dark mode toggle, imported the sorter from Weebly to be embedded to [Notion](https://littleplanet17.notion.site/piccolo-pianeta-2b5e9802833b813ea764cc406ede6050).
  * 2026/10/04 - Original version launched.
 
 ## Credits
