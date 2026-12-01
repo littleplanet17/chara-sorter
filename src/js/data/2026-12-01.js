@@ -141,7 +141,7 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "Claire-Ann Verogli",
+    name: "Yomi Hondou",
     img: "flg15.png",
     opts: {
       verses: ["FLG"],
@@ -149,7 +149,7 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
-    name: "Yomi Hondou",
+    name: "Claire-Ann Verogli",
     img: "flg16.png",
     opts: {
       verses: ["FLG"],
